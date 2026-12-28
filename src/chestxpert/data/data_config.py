@@ -17,3 +17,7 @@ TARGET_LABELS = [
     "Effusion",
     "Pneumonia"
 ]
+
+
+
+IMAGE_DIR = DATA_DIR / "images-224" / "images-224"
